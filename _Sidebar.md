@@ -1,7 +1,5 @@
 
-
-
-### [FTC VisionPortal Guide](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki)
+### [FTC VisionPortal Guide](Home)
 * [01 VisionPortal Overview](VisionPortal-Overview)
 * [02 AprilTag Introduction](AprilTag-Introduction)
 * [03 Processor Initialization](Processor-Initialization)

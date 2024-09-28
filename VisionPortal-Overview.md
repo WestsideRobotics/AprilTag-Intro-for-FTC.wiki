@@ -1,9 +1,10 @@
 # VisionPortal Overview
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
 
 -->
 
@@ -49,23 +50,23 @@ The FTC SDK describes AprilTag pose **relative to the camera**, by default.  Thi
 
 ## VisionPortal Guide - Page Links
 
-* [01 VisionPortal Overview](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-Overview) - this page
-* [02 AprilTag Introduction](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Introduction)
-* [03 Processor Initialization](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/Processor-Initialization)
-* [04 VisionPortal Initialization](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-Initialization)
-* [05 VisionPortal Previews](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-Previews)
-* [06 AprilTag ID Code](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-ID-Code)
-* [07 AprilTag Metadata](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Metadata)
-* [08 Reference Frame](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Reference-Frame)
-* [09 Camera Calibration](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Camera-Calibration)
-* [10 AprilTag Pose](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Pose)
-* [11 AprilTag Library](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Library)
-* [12 Managing CPU and Bandwidth](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-CPU-and-Bandwidth)
-* [13 Camera Controls](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-Camera-Controls)
-* [14 MultiPortal](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/Vision-MultiPortal)
-* [15 Advanced Use](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-advanced-Use)
+* [01 VisionPortal Overview](VisionPortal-Overview) - this page
+* [02 AprilTag Introduction](AprilTag-Introduction)
+* [03 Processor Initialization](Processor-Initialization)
+* [04 VisionPortal Initialization](VisionPortal-Initialization)
+* [05 VisionPortal Previews](VisionPortal-Previews)
+* [06 AprilTag ID Code](AprilTag-ID-Code)
+* [07 AprilTag Metadata](AprilTag-Metadata)
+* [08 Reference Frame](AprilTag-Reference-Frame)
+* [09 Camera Calibration](AprilTag-Camera-Calibration)
+* [10 AprilTag Pose](AprilTag-Pose)
+* [11 AprilTag Library](AprilTag-Library)
+* [12 Managing CPU and Bandwidth](VisionPortal-CPU-and-Bandwidth)
+* [13 Camera Controls](VisionPortal-Camera-Controls)
+* [14 MultiPortal](Vision-MultiPortal)
+* [15 Advanced Use](AprilTag-advanced-Use)
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-Overview]]</i><p>
+<p align="right"><i>[[Return to Top|VisionPortal-Overview]]</i><p>
 
 ============
 
