@@ -1,9 +1,11 @@
 
 # AprilTag Camera Calibration
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 To provide good pose estimates, **each RC phone camera or webcam model** requires calibration data, for **each specific resolution**.
@@ -85,7 +87,7 @@ These are found in the SDK file `builtinwebcamcalibrations.xml`.  In Android Stu
 
 Android RC phone cameras also need calibration data for good pose estimates.  The FTC SDK provides no lens intrinsics for these cameras.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Camera-Calibration]]</i><p>
+<p align="right"><i>[[Return to Top|AprilTag-Camera-Calibration]]</i><p>
 
 ===========
 

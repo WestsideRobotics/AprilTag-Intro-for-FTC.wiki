@@ -1,9 +1,10 @@
 # AprilTag ID Code
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
-
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 After the AprilTag Processor and VisionPortal have been **initialized**, your OpMode can begin tag detection.
@@ -71,7 +72,7 @@ By default, the FTC SDK recognizes the ID code of **any** 36h11 AprilTag, even i
 
 An OpMode can also place other tags in a Library, to supplement or overwrite default tags.  This is covered further at the **Library** page.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-ID-Code]]</i><p>
+<p align="right"><i>[[Return to Top|AprilTag-ID-Code]]</i><p>
 
 ============
 

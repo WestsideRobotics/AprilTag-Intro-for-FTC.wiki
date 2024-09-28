@@ -1,12 +1,14 @@
 
 # Processor Initialization
 
+
+<!-- 
+Any text here will not appear at the published wiki.
+
 <i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 
 <i>v02b 7-9-2023 renamed from AprilTag Initialization to Processor Initialization.  Added TFOD Processor, moved VisionPortal Initialization to its own Page 04.</i>
 
-<!-- 
-Any text here will not appear at the published wiki.
 -->
 
 ## AprilTag Initialization - Overview
@@ -219,7 +221,7 @@ Again, use this only to **re-enable** the processor, after **disabling** (by set
 
 ---
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/Processor-Initialization]]</i><p>
+<p align="right"><i>[[Return to Top|Processor-Initialization]]</i><p>
 
 ============
 

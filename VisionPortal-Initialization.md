@@ -1,10 +1,12 @@
 	
 # VisionPortal Initialization
 
-<i>v02 7-9-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
 <p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Introduction]]</i><p>
+
+v02 7-9-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 ## Overview
@@ -147,7 +149,7 @@ Again, use this only to **re-enable** the processor, after **disabling** (by set
 ---
 
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-Initialization]]</i><p>
+<p align="right"><i>[[Return to Top|VisionPortal-Initialization]]</i><p>
 
 ============
 

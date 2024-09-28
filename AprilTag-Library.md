@@ -1,9 +1,11 @@
 
 # AprilTag Library
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 For an FTC match, your OpMode has a known set of AprilTags to detect. They are preloaded by default or specified by you, with or without custom tags.
@@ -343,7 +345,7 @@ Or you might prefer to use your own tag names, or distance units.
 
 Advanced users might want to specify the **location** of a predefined tag **on the FTC game field**.  This can be done with the optional Vector and Quaternion fields.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Library]]</i><p>
+<p align="right"><i>[[Return to Top|AprilTag-Library]]</i><p>
 
 ============
 

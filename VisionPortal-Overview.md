@@ -44,7 +44,7 @@ AprilTag is a popular vision technology for detecting a simple black-and-white t
 <i>photo credit: Mike Silversides</i>
 </p>
 
-**All sections of this Guide assume prior reading of the [AprilTag Introduction](https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Introduction).**
+**All sections of this Guide assume prior reading of the next section: [AprilTag Introduction](AprilTag-Introduction).**
 
 The FTC SDK describes AprilTag pose **relative to the camera**, by default.  This computing process is called **pose estimation**, a term that emphasizes this is an estimate only, based on many factors including **camera calibration**.  You must determine AprilTag's best use for reaching your FTC goals.
 

@@ -1,8 +1,10 @@
 # AprilTag Reference Frame
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 
@@ -61,7 +63,7 @@ More discussion of the FTC AprilTag reference frame is available [**before 8.2 r
 This section described the SDK's default AprilTag reference frame.  Teams are welcome to make other calculations, such as the pose of the camera (or robot) relative to the AprilTag, or **relative to the FTC game field**.  Such advanced efforts can be useful and a good learning exercise, beyond the scope of the FTC SDK and this guide.
 
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Reference-Frame]]</i><p>
+<p align="right"><i>[[Return to Top|AprilTag-Reference-Frame]]</i><p>
 
 ============
 

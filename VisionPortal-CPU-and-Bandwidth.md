@@ -1,7 +1,6 @@
 
 # VisionPortal CPU and Bandwidth
 
-<i>v02 7-10-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 
 <!-- 
 Any text here will not appear at the published wiki.
@@ -11,6 +10,8 @@ Any text here will not appear at the published wiki.
 Currently in SDK 8.2 (without this method) "if you turn off the processors and viewport but leave the stream running, there are still memory copies and color conversion being run".
 
 Side note: The camera status enums replaced the Boolean `isCameraOpened()`, used to wait before using Camera Controls.  That method was never publicly released, as its replacement happened during development of SDK 8.2.
+
+v02 7-10-2023 first draft for Tech Team review, posted at ftc_sdk
 
 -->
 ## Introduction
@@ -322,7 +323,7 @@ All of the above features are easily found in the relevant **FTC Blocks** toolbo
 
 **Java** users should review the VisionPortal interface at the FTC [**Javadocs**](https://javadoc.io/doc/org.firstinspires.ftc/RobotCore/latest/overview-summary.html) site.  Click **FRAMES** for easy navigation.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-CPU-and-Bandwidth]]</i><p>
+<p align="right"><i>[[Return to Top|VisionPortal-CPU-and-Bandwidth]]</i><p>
 
 ============
 

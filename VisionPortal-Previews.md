@@ -1,9 +1,11 @@
 
 # VisionPortal Previews
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 ## Introduction
@@ -85,7 +87,7 @@ Note that viewing the video stream from the same orientation as the statistics t
 
 Also note that for RC phone cameras, the LiveView preview is rotated (independent of rotation enum) such that the preview is the way you "expect" as if you were to open the camera app on the phone. That rotation happens during the GPU-accelerated rendering of the bitmap and is significantly easier on resources.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-Previews]]</i><p>
+<p align="right"><i>[[Return to Top|VisionPortal-Previews]]</i><p>
 
 ============
 

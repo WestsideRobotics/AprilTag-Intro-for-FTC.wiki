@@ -1,8 +1,10 @@
 # AprilTag Advanced Use
 
-<i>v02 7-10-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-10-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 ## Overview
 
@@ -105,7 +107,7 @@ All of the above features are easily found in the relevant **FTC Blocks** toolbo
 
 **Java** users should review the VisionPortal interface at the FTC [**Javadocs**](https://javadoc.io/doc/org.firstinspires.ftc/RobotCore/latest/overview-summary.html) site.  Click **FRAMES** for easy navigation.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Advanced-Use]]</i><p>
+<p align="right"><i>[[Return to Top|AprilTag-Advanced-Use]]</i><p>
 
 ============
 

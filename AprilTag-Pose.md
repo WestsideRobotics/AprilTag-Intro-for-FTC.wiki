@@ -1,9 +1,11 @@
 
 # AprilTag Pose
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 The SDK can evaluate a **flat AprilTag** (not curved) to estimate **pose**, the combination of:
@@ -84,7 +86,7 @@ To avoid logic errors, an OpMode can check the Metadata for a **null** condition
 
 More discussion of FTC AprilTag pose data is available [**before 8.2 release**](https://github.com/FIRST-Tech-Challenge/ftc_sdk/files/11316124/Understanding.AprilTag.detection.values.pdf) and [**after 8.2 release**](https://ftc-docs.firstinspires.org/apriltag-detection-values).
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Pose]]</i><p>
+<p align="right"><i>[[Return to Top|AprilTag-Pose]]</i><p>
 
 ============
 

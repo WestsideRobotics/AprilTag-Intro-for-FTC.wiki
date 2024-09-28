@@ -1,7 +1,6 @@
 
 # Vision MultiPortal
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
 ** SHOW JAVA also
@@ -9,6 +8,8 @@ Any text here will not appear at the published wiki.
 
 6-8-23 8:58 Windwoes
 "I think some things have changed since your last test; also, it depends on e.g. how many tags you have in frame and even the location in the frame.  I think it's probably best not to try to provide exhaustive charts."
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
 
 -->
 
@@ -76,7 +77,7 @@ For both formats, higher resolution reduces frame rate.  The **Managing CPU and 
 
 Teams can evaluate these tradeoffs, assisted by the new reporting feature `getFps()`, providing Frames Per Second (FPS).  It's available for Blocks and Java.
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/Vision-MultiPortal]]</i><p>
+<p align="right"><i>[[Return to Top|Vision-MultiPortal]]</i><p>
 
 ============
 

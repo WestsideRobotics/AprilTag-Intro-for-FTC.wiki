@@ -1,9 +1,11 @@
 # AprilTag Metadata
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 ## Introduction
@@ -68,7 +70,7 @@ To avoid logic errors, an OpMode can check the Metadata for a **null** condition
 - Blocks: `ConceptAprilTag`
 - Java: `ConceptAprilTag.java`
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Metadata]]</i><p>
+<p align="right"><i>[[Return to Top|AprilTag-Metadata]]</i><p>
 
 ============
 

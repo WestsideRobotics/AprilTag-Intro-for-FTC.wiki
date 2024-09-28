@@ -1,20 +1,23 @@
 
 # AprilTag Introduction
 
-<i>v02 6-30-2023 rough draft published for Tech Team review</i>
-
-<i>v03 6-30-2023 many updates, including new section on Annotations, expanded Advanced Use.</i>
-
-<i>v04 7-3-2023 reflects input from @texasdiaz and @gearsincorg, and other edits</i>
-
-<i>v05 7-7-2023 reflects input from @Windwoes, updates from @gearsincorg, and other edits</i>
-
-<i>revert to common v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk as Page 02</i>
 
 <!-- 
 This text does not appear at the published wiki.
 v01 5-1-2023 rough draft during PR development, requested last Friday by JoAnn and Danny
 v02 6-30-2023  returning to this after much testing of (constantly changing) VisionPortal code, in Java and Blocks
+
+v02 6-30-2023 rough draft published for Tech Team review
+
+v03 6-30-2023 many updates, including new section on Annotations, expanded Advanced Use.
+
+v04 7-3-2023 reflects input from @texasdiaz and @gearsincorg, and other edits
+
+v05 7-7-2023 reflects input from @Windwoes, updates from @gearsincorg, and other edits
+
+revert to common v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk as Page 02
+
+
 -->
 ## Introduction
 
@@ -236,7 +239,7 @@ Multiple cameras are supported, and a single OpMode can use AprilTag and TensorF
 
 **In FTC, AprilTag is ready to take center stage!**
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/AprilTag-Introduction]]</i><p>
+<p align="right"><i>[[Return to Top|AprilTag-Introduction]]</i><p>
 
 ============
 

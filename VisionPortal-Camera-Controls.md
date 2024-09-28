@@ -1,9 +1,11 @@
 
 # VisionPortal Camera Controls
 
-<i>v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk</i>
 <!-- 
 Any text here will not appear at the published wiki.
+
+v02 7-8-2023 first draft for Tech Team review, posted at ftc_sdk
+
 -->
 
 Clearer camera images can improve AprilTag (and TFOD) vision processing.  The FTC SDK offers powerful **webcam controls** (Exposure, Gain, Focus, and more), now available in Blocks!  These controls can be applied under various lighting conditions.
@@ -159,7 +161,7 @@ The gamepad can raise and lower the webcam's **Exposure value**, while observing
 
 <p align="center">[[https://github.com/WestsideRobotics/AprilTag-Intro-for-FTC/wiki/images/Camera-controls/050-Blocks-Exposure-OpMode.png]]</p>
 
-<p align="right"><i>[[Return to Top|https://github.com/FIRST-Tech-Challenge/ftc_sdk/wiki/VisionPortal-Camera-Controls]]</i><p>
+<p align="right"><i>[[Return to Top|VisionPortal-Camera-Controls]]</i><p>
 
 ============
 
