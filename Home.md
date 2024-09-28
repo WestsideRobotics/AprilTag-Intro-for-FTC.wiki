@@ -1,5 +1,5 @@
 
-**<i>FIRST</i> Tech Challenge** introduces **VisionPortal**, a  comprehensive new interface for FTC vision processing.
+In 2023 **<i>FIRST</i> Tech Challenge** introduced **VisionPortal**, a comprehensive new interface for FTC vision processing.
 
 This VisionPortal Guide begins at the first link in the Sidebar at the right side.
 
